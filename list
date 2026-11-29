@@ -1,0 +1,114 @@
+! =====================================================
+! БЛОКИРОВКА СКРЫТОГО ОПРЕДЕЛЕНИЯ IP ПРИЛОЖЕНИЯМИ
+! Обновлено: 2026-04-21
+! Через VPN (не блокируем): maxmind.com, ip-api.com,
+! ipapi.co, ipinfo.io, ipdata.co, ipqualityscore.com,
+! spur.us, fraudguard.io
+! =====================================================
+! === IP API — используются приложениями скрытно ===
+||ipapi.com^
+||ipapi.is^
+||ipgeolocation.io^
+||ipstack.com^
+||ipregistry.co^
+||ipwhois.io^
+||ipwho.is^
+||abstractapi.com^
+||apiip.net^
+||freeipapi.com^
+||ipbase.com^
+||greip.io^
+||getipintel.net^
+||fraudlogix.com^
+! === Простые IP-эндпоинты ===
+||icanhazip.com^
+||ifconfig.me^
+||ifconfig.co^
+||ifconfig.io^
+||ident.me^
+||ip.sb^
+||ip.me^
+||myip.wtf^
+||ipecho.net^
+||l2.io^
+||seeip.org^
+||wtfismyip.com^
+||wgetip.com^
+! === Геолокационные API ===
+||freegeoip.app^
+||geojs.io^
+||geolocation-db.com^
+||geoplugin.com^
+||geoplugin.net^
+||bigdatacloud.net^
+||db-ip.com^
+||ip2location.com^
+||ip2location.io^
+||ip2c.org^
+||sypexgeo.net^
+||sxgeo.city^
+||iplocate.io^
+! === Агрегаторы/трекинг ===
+||51degrees.com^
+||apivoid.com^
+||ipligence.com^
+||nodedata.io^
+||whoisxmlapi.com^
+||ip2whois.com^
+! === STUN сторонние (WebRTC утечки) ===
+||stun.ekiga.net^
+||stun.ideasip.com^
+||stun.stunprotocol.org^
+||stun.voiparound.com^
+||stun.voipbuster.com^
+||stun.voipstunt.com^
+||stun.voxgratia.org^
+||stun.schlund.de^
+||stun.rixtelecom.se^
+||stun.qq.com^
+||stun.miwifi.com^
+! === TURN публичные ===
+||turn.anyfirewall.com^
+||turn.bistri.com^
+||turn.num.viagenie.ca^
+||freeturn.net^
+||openrelayproject.org^
+||turnix.io^
+||fastturn.net^
+! === Российские IP-сервисы ===
+||2ip.ru^
+||2ip.io^
+||ip-api.ru^
+||myip.ru^
+||checkip.ru^
+||ip.mail.ru^
+||ip.nic.ru^
+||geoip.noc.gov.ru^
+||ip2ruscity.com^
+||dadata.ru^
+! === Telemetry / Crash Reporting — ingest эндпоинты ===
+||ingest.sentry.io^
+||ingest.us.sentry.io^
+||ingest.de.sentry.io^
+||bam.nr-data.net^
+||bam-cell.nr-data.net^
+||js-agent.newrelic.com^
+||browser-intake-datadoghq.com^
+||logs.browser-intake-datadoghq.com^
+||rum.browser-intake-datadoghq.com^
+||r.lr-ingest.io^
+||cdn.lr-ingest.io^
+||api.rollbar.com^
+||api.raygun.io^
+||firebaselogging-pa.googleapis.com^
+||app-measurement.com^
+! === Пользовательские настройки ===
+||api.ipify.org^
+||ipv6-internet.yandex.net^
+||ipv4-internet.yandex.net^
+||trace-flow.ru^
+||checkip.amazonaws.com^
+||app-analytics-services.com^
+||report.appmetrica.yandex.net^
+||rutrk.org^
+||doubleclick.net^
